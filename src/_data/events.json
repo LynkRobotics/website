@@ -1,8 +1,8 @@
 {
   "_comment": "Upcoming events shown on the home page. 'meetings' is the standing rehearsal block; 'competitions' are formatted from ISO dates. Set qualifierNote on the first event that is conditional on qualifying.",
   "meetings": {
-    "when": "Mon, Tues, Thurs, & Fri | 6:30-9 PM + Sat | 11:30 AM",
-    "what": "Season Team Meetings",
+    "when": "Mon (CAD Classes) & Tues (Team Meetings) | 6:30-8 PM",
+    "what": "Team Meetings & CAD Classes",
     "where": "9496 LYNK Robotics HQ, 228 Callahan Koon Rd, Spindale, NC"
   },
   "qualifierNote": "Additional competition dates we'll attend, if we're able to qualify:",
