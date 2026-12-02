@@ -38,7 +38,8 @@
       "venue": "Greensboro Special Events Center | Greensboro, NC",
       "url": "https://frc-events.firstinspires.org/2027/NCCMP",
       "conditional": true,
-      "city": "Greensboro, NC"
+      "city": "Greensboro, NC",
+      "name": "North Carolina State Championship"
     },
     {
       "start": "2027-04-28",
@@ -47,7 +48,8 @@
       "venue": "George R. Brown Convention Center | Houston, TX",
       "url": "https://www.firstinspires.org/programs/first-championship",
       "conditional": true,
-      "city": "Houston, TX"
+      "city": "Houston, TX",
+      "name": "World Championship"
     }
   ]
 }

@@ -112,15 +112,15 @@ socialImage: /assets/img/hero/invest.jpg
         </ul>
         <p>{{ events.qualifierNote }}</p>
         <ul>
-          <li>
-            April 9–12 North Carolina
-            <a href="https://frc-events.firstinspires.org/2026/NCCMP" rel="noopener" target="_blank">State Championship</a>
-          </li>
-          <li>
-            April 29–May 2
-            <a href="https://www.firstchampionship.org" rel="noopener" target="_blank">World Championship</a>
-            in Houston, TX
-          </li>
+          {%- for ev in events.competitions %}
+            {%- if ev.conditional %}
+              <li>
+                {{ ev.start | prettyDate }}–{{ ev.end | prettyDate }}
+                <a href="{{ ev.url }}" rel="noopener" target="_blank">{{ ev.name or ev.kind }}</a>
+                in {{ ev.city }}
+              </li>
+            {%- endif %}
+          {%- endfor %}
         </ul>
         <p>
           Please <a href="mailto:{{ site.contact.email }}">contact us</a> if you
