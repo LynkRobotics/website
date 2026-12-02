@@ -8,41 +8,41 @@
   "qualifierNote": "Additional competition dates we'll attend, if we're able to qualify:",
   "competitions": [
     {
-      "start": "2026-03-05",
-      "end": "2026-03-07",
-      "kind": "Inter-District Competition",
-      "venue": "The City of North Charleston Athletic Center | North Charleston, SC",
-      "url": "https://frc-events.firstinspires.org/2026/SCCHA",
-      "city": "North Charleston, SC"
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "kind": "District Competition",
+      "venue": "Cox Mill High School | Concord, NC",
+      "url": "https://frc-events.firstinspires.org/2027/NCCAB",
+      "city": "Concord, NC"
     },
     {
-      "start": "2026-03-20",
-      "end": "2026-03-22",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
       "kind": "District Competition",
       "venue": "Heritage High School | Wake Forest, NC",
-      "url": "https://frc-events.firstinspires.org/2026/NCWK2",
+      "url": "https://frc-events.firstinspires.org/2027/NCWAK",
       "city": "Wake Forest, NC"
     },
     {
-      "start": "2026-03-27",
-      "end": "2026-03-29",
-      "kind": "District Competition",
-      "venue": "Jones Center @ UNC Pembroke | Pembroke, NC",
-      "url": "https://frc-events.firstinspires.org/2026/NCPEM",
-      "city": "Pembroke, NC"
+      "start": "2027-04-01",
+      "end": "2027-04-03",
+      "kind": "Inter-District Competition",
+      "venue": "Sumter County Civic Center | Sumter, SC",
+      "url": "https://frc-events.firstinspires.org/2027/SCSUM",
+      "city": "Sumter, SC"
     },
     {
-      "start": "2026-04-09",
-      "end": "2026-04-12",
+      "start": "2027-04-15",
+      "end": "2027-04-18",
       "kind": "State Competition",
       "venue": "Greensboro Special Events Center | Greensboro, NC",
-      "url": "https://frc-events.firstinspires.org/2026/NCCMP",
+      "url": "https://frc-events.firstinspires.org/2027/NCCMP",
       "conditional": true,
       "city": "Greensboro, NC"
     },
     {
-      "start": "2026-04-29",
-      "end": "2026-05-02",
+      "start": "2027-04-28",
+      "end": "2027-05-01",
       "kind": "Worlds Competition",
       "venue": "George R. Brown Convention Center | Houston, TX",
       "url": "https://www.firstinspires.org/programs/first-championship",
